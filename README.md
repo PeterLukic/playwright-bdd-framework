@@ -44,7 +44,7 @@ pytest step_definitions/login_steps.py -v
 
 ### Run with HTML report
 ```bash
-pytest step_definitions/ -v --html=report.html --self-contained-html
+python -m pytest step_definitions/ -v --html=reports/report.html --self-contained-html -n auto
 ```
 
 ## Configuration
